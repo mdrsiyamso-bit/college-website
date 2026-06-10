@@ -1,0 +1,19 @@
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+
+/* Custom Dhaka University Inspired Branding Colors */
+
+.text-du-blue { color: #002147; }
+.border-du-blue { border-color: #002147; }
+.bg-du-accent { background-color: #8b0000; } /* Crimson Accent */
+
+/* Smooth animation utility for required hover effects */
+.hover-scale {
+    transition: all 0.3s ease-in-out;
+}
+.hover-scale:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(4, 43, 171, 0.1);
+    background-color: #1176db;
+}
+
+

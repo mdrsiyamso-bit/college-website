@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions Office Contact | GGC</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+   <div class="bg-gradient-to-r from-blue-900 to-black text-white py-3 px-6 text-xs shadow-inner">
+        <div class="w-full max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold text-2xs">GGC</div>
+                <span>🏛️ National University Affiliated Standard</span>
+                <span class="text-gray-400">|</span>
+                <span>Govt. Code: 5101</span>
+            </div>
+            <div class="space-x-4">
+                <a href="contact.html" class="hover:underline">Student Portal</a>
+                <a href="product.html" class="hover:underline">E-Library Login</a>
+                <a href="about.html" class="hover:underline">Faculty Login</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="bg-white shadow-md sticky top-0 z-50 border-b-4 border-yellow-500">
+        <div class="w-full max-w-7xl mx-auto px-6 py-4 flex flex-col lg:flex-row justify-between items-center gap-4">
+            
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 bg-white p-1 rounded-lg border border-gray-200 shadow-sm">
+                    <img src="./img/college-logo.png.jpg" 
+                         alt="Gafargaon Government College Logo" 
+                         class="h-14 w-auto object-contain transition-transform duration-300 hover:scale-105"
+                         onerror="this.onerror=null; this.parentNode.innerHTML='<div class="w-14 h-14 bg-blue-900 text-white font-bold flex items-center justify-center rounded"></div>
+                </div>
+                <div>
+                 
+    
+                     <a href="index.html" class="text-xl md:text-2xl font-black text-blue-900 tracking-tight block">
+                        GAFARGAON GOVERNMENT COLLEGE </a>
+     
+                      <span class="text-xs font-bold text-gray-500 tracking-widest uppercase block mt-0.5">
+                       🌐 Department of English (Est. 1950)
+                                                             </span>
+
+                  </div>
+                </div>
+            </div>
+
+            <nav class="space-x-1 md:space-x-4 text-sm font-bold flex flex-wrap justify-center">
+                <a href="index.html" class="bg-blue-900 text-white px-4 py-2 rounded transition">Home</a>
+                <a href="product.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Seminar Library</a>
+                <a href="about.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Faculty Profiles</a>
+                <a href="contact.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Admissions Desk</a>
+            </nav>
+            
+            <div id="live-clock" class="text-xs font-mono text-gray-500 bg-gray-100 px-3 py-1.5 rounded border border-gray-200"></div>
+        </div>
+    </header>
+
+    <main class="w-full max-w-6xl mx-auto px-6 py-12 flex-grow grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <div class="lg:col-span-2 bg-white p-6 rounded-xl shadow border border-gray-200 text-xs">
+            <h2 class="text-xl font-bold text-gray-900 mb-1">Submit Academic Inquiry Packet</h2>
+            <p class="text-gray-500 mb-6">File institutional requests regarding credit transfers, course modules, or seat availability directly with the registrar.</p>
+            
+            <form id="contact-form" onsubmit="handleCollegeFormSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-bold text-gray-600 mb-1">Applicant/Student Full Name</label>
+                        <input type="text" required class="w-full p-2.5 bg-gray-50 border border-gray-300 rounded text-xs focus:ring-1 focus:ring-blue-950 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-gray-600 mb-1">Contact Email Address</label>
+                        <input type="email" required class="w-full p-2.5 bg-gray-50 border border-gray-300 rounded text-xs focus:ring-1 focus:ring-blue-950 focus:outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold text-gray-600 mb-1">Inquiry Subject</label>
+                    <input type="text" required class="w-full p-2.5 bg-gray-50 border border-gray-300 rounded text-xs focus:ring-1 focus:ring-blue-950 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block font-bold text-gray-600 mb-1">Elaborate Your Question Statement</label>
+                    <textarea rows="4" required class="w-full p-2.5 bg-gray-50 border border-gray-300 rounded text-xs focus:ring-1 focus:ring-blue-950 focus:outline-none" placeholder="Type here..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-900 text-white font-bold py-3 rounded hover:bg-blue-800 transition shadow tracking-wider uppercase text-2xs">
+                    Log Formal Inquiry Packet
+                </button>
+            </form>
+        </div>
+
+        <div class="space-y-6 text-xs">
+            <div class="bg-blue-900 text-white p-5 rounded-xl shadow">
+                <h3 class="font-bold text-sm text-yellow-400 mb-2">Office Directory</h3>
+                <p class="opacity-90 mb-1">📥 Registrar Support Inbox:</p>
+                <a href="mailto:english@gafargaongovtcollege.edu.bd" class="font-mono block text-blue-300 hover:underline mb-3 text-2xs">english@gafargaongovtcollege.edu.bd</a>
+                <p class="text-3xs text-blue-200 leading-relaxed">Office Hours: Sunday through Thursday, 10:00 AM to 04:00 PM (Closed on public and board holidays).</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-xl shadow border border-gray-200">
+                <h3 class="font-bold text-sm text-gray-900 mb-3 border-b pb-1">📚 Extrabound Scholarly Links</h3>
+                <div class="flex flex-col space-y-2.5 font-medium text-gray-600">
+                    <a href="https://www.wikipedia.org" target="_blank" class="hover:text-blue-900">📝 MLA Citation Manuals <span class="text-3xs text-gray-400 font-normal">(Writing Resource)</span></a>
+                    <a href="https://www.wikipedia.org" target="_blank" class="hover:text-blue-900">📖 Project Gutenberg Vault <span class="text-3xs text-gray-400 font-normal">(Free Classic Texts)</span></a>
+                    <a href="https://www.wikipedia.org" target="_blank" class="hover:text-blue-900">🎓 British Council Portal <span class="text-3xs text-gray-400 font-normal">(Linguistics Study)</span></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="modal-overlay" class="fixed inset-0 bg-black bg-opacity-60 z-50 flex items-center justify-center hidden p-4 text-xs">
+        <div class="bg-white p-6 rounded-xl max-w-sm w-full shadow-2xl text-center border border-gray-200">
+            <div class="w-12 h-12 bg-blue-100 text-blue-900 rounded-full flex items-center justify-center mx-auto text-xl mb-3">✓</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-1">Inquiry Packet Logged</h3>
+            <p class="text-gray-500 mb-5 leading-relaxed">Your data has been cleanly queued into Gafargaon Government College's main database registrar tracking system.</p>
+            <button onclick="closeCollegeModal()" class="w-full bg-blue-900 text-white font-bold py-2 rounded hover:bg-blue-800 transition">
+                Close Active Window
+            </button>
+        </div>
+    </div>
+
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end text-xs">
+        <div id="chat-window" class="w-72 h-80 bg-white shadow-2xl rounded-xl border border-gray-200 hidden flex-col overflow-hidden mb-2">
+            <div class="bg-blue-900 p-3 text-white flex items-center space-x-2">
+                <div class="w-2.5 h-2.5 bg-green-400 rounded-full animate-ping"></div>
+                <div>
+                    <h4 class="font-bold text-2xs">Mr. Mehedi (Academic Desk Specialist)</h4>
+                    <p class="text-3xs text-blue-200">Online • Live Advisory</p>
+                </div>
+            </div>
+            <div class="p-3 flex-grow overflow-y-auto space-y-2 text-2xs text-gray-700" id="chat-messages">
+                <div class="bg-gray-100 p-2 rounded rounded-tl-none max-w-[85%] leading-relaxed">
+                    Welcome to Gafargaon Government College English support channel. Looking for details on library text access, exam matrices, or class routines? Type below!
+                </div>
+            </div>
+            <div class="p-1.5 border-t border-gray-100 flex gap-2 bg-gray-50">
+                <input id="chat-input" type="text" placeholder="Type course query..." class="flex-grow p-1.5 border border-gray-300 rounded text-2xs focus:outline-none focus:ring-1 focus:ring-blue-900">
+                <button onclick="sendCollegeChatMessage()" class="bg-blue-900 text-white px-2.5 py-1 rounded text-2xs font-bold hover:bg-blue-800">Send</button>
+            </div>
+        </div>
+        <button onclick="toggleCollegeChatWindow()" class="bg-blue-900 text-white px-4 py-2.5 rounded-full shadow-xl font-bold flex items-center space-x-2 hover:bg-blue-800 transition transform active:scale-95 text-2xs">
+            <span>💬 Live Academic Support Desk</span>
+        </button>
+    </div>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center text-xs">
+        <p>&copy; 2026 Gafargaon Government College | Department of English</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

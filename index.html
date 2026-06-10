@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of English | Gafargaon Govt College</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+    <div class="bg-gradient-to-r from-blue-900 to-black text-white py-3 px-6 text-xs shadow-inner">
+        <div class="w-full max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-6 h-6 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold text-2xs">GGC</div>
+                <span>🏛️ National University Affiliated Standard</span>
+                <span class="text-gray-400">|</span>
+                <span>Govt. Code: 5101</span>
+            </div>
+            <div class="space-x-4">
+                <a href="contact.html" class="hover:underline">Student Portal</a>
+                <a href="product.html" class="hover:underline">E-Library Login</a>
+                <a href="about.html" class="hover:underline">Faculty Login</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="bg-white shadow-md sticky top-0 z-50 border-b-4 border-yellow-500">
+        <div class="w-full max-w-7xl mx-auto px-6 py-4 flex flex-col lg:flex-row justify-between items-center gap-4">
+            
+            <div class="flex items-center space-x-4">
+                <div class="flex-shrink-0 bg-white p-1 rounded-lg border border-gray-200 shadow-sm">
+                    <img src="./img/college-logo.png.jpg" 
+                         alt="Gafargaon Government College Logo" 
+                         class="h-14 w-auto object-contain transition-transform duration-300 hover:scale-105"
+                         onerror="this.onerror=null; this.parentNode.innerHTML='<div class="w-14 h-14 bg-blue-900 text-white font-bold flex items-center justify-center rounded"></div>
+                </div>
+                <div>
+                 
+    
+                     <a href="index.html" class="text-xl md:text-2xl font-black text-blue-900 tracking-tight block">
+                        GAFARGAON GOVERNMENT COLLEGE </a>
+     
+                      <span class="text-xs font-bold text-gray-500 tracking-widest uppercase block mt-0.5">
+                       🌐 Department of English (Est. 1950)
+                                                             </span>
+
+                  </div>
+                </div>
+            </div>
+
+            <nav class="space-x-1 md:space-x-4 text-sm font-bold flex flex-wrap justify-center">
+                <a href="index.html" class="bg-blue-900 text-white px-4 py-2 rounded transition">Home</a>
+                <a href="product.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Seminar Library</a>
+                <a href="about.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Faculty Profiles</a>
+                <a href="contact.html" class="text-gray-700 hover:bg-gray-100 px-4 py-2 rounded transition">Admissions Desk</a>
+            </nav>
+            
+            <div id="live-clock" class="text-xs font-mono text-gray-500 bg-gray-100 px-3 py-1.5 rounded border border-gray-200"></div>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-br from-blue-900 via-indigo-950 to-black text-white py-16 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="w-full max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center relative z-10 gap-6">
+            <div class="text-center md:text-left max-w-3xl">
+                <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">Welcome to the Center of Literary Studies</h1>
+                <p class="text-lg md:text-xl text-gray-300 leading-relaxed">This Website Is Created by <span class="text-yellow-400 font-bold">Md. Moshiur Rahman Siyam</span> — Web Designer & Developer.</p>
+            </div>
+            <div class="hidden md:block w-32 h-32 bg-white bg-opacity-10 p-3 rounded-full backdrop-blur-sm border border-white border-opacity-20 shadow-2xl flex items-center justify-center">
+                <img src="./img/college-logo.png.jpg" alt="Institutional Seal" class="w-full h-full object-contain opacity-80">
+            </div>
+        </div>
+    </section>
+
+    <main class="w-full max-w-7xl mx-auto px-6 py-12 flex-grow grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <div class="lg:col-span-2 space-y-12">
+            
+            <section class="bg-white rounded-xl shadow border border-gray-200 p-6">
+                <div class="border-b border-gray-100 pb-4 mb-6">
+                    <h2 class="text-2xl font-bold text-blue-900 flex items-center gap-2">🎓 Curriculum Stream Selector</h2>
+                    <p class="text-xs text-gray-500 mt-1">Answer the institutional placement vectors to determine your recommended literature track.</p>
+                </div>
+                
+                <form id="quiz-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Select Preferred Literary Paradigm:</label>
+                        <select id="era-preference" class="w-full p-3 bg-gray-50 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-blue-900 focus:outline-none">
+                            <option value="classical">Classical Antiquity, Romantic Poetry & Shakespearean Drama</option>
+                            <option value="modern">Modernism, Continental Fiction & Post-Colonial Writing</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Intended Career/Professional Execution:</label>
+                        <select id="skill-focus" class="w-full p-3 bg-gray-50 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-blue-900 focus:outline-none">
+                            <option value="analytical">Advanced Academic Research, Critical Writing & Journalism</option>
+                            <option value="practical">English Language Teaching (ELT), Corporate Comms & BCS Tracks</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Primary Structural Resource Dependency:</label>
+                        <select id="resource-style" class="w-full p-3 bg-gray-50 border border-gray-300 rounded text-sm focus:ring-2 focus:ring-blue-900 focus:outline-none">
+                            <option value="library">Archival Monograph Analysis (Seminar Library-Intensive)</option>
+                            <option value="interactive">Linguistics Lab Diagnostics & Dialogue Workshops</option>
+                        </select>
+                    </div>
+                    <button type="button" onclick="runCollegeMatchmaker()" class="w-full bg-blue-900 text-white font-bold py-3 px-6 rounded hover:bg-blue-800 transition tracking-wide text-sm shadow">
+                        Process Academic Diagnosis
+                    </button>
+                </form>
+                <div id="quiz-result" class="mt-4 p-4 rounded text-center font-bold text-sm hidden border transition-all"></div>
+            </section>
+
+            <section class="space-y-4">
+                <h3 class="text-xl font-bold text-blue-900 border-b-2 border-blue-900 pb-2">📸 Department Galleries</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div class="overflow-hidden rounded shadow border border-gray-200 hover-scale"><img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=400&q=80" alt="Building" class="w-full h-40 object-cover"></div>
+                    <div class="overflow-hidden rounded shadow border border-gray-200 hover-scale"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="Library" class="w-full h-40 object-cover"></div>
+                    <div class="overflow-hidden rounded shadow border border-gray-200 hover-scale"><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=400&q=80" alt="Seminar Room" class="w-full h-40 object-cover"></div>
+                    <div class="overflow-hidden rounded shadow border border-gray-200 hover-scale"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=400&q=80" alt="Books" class="w-full h-40 object-cover"></div>
+                </div>
+            </section>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-200">
+                    <h4 class="text-lg font-bold text-blue-900 mb-3">🌟 Popular Academic Programs</h4>
+                    <ul class="space-y-2.5 text-xs text-gray-600 leading-relaxed">
+                        <li>🔷 <strong class="text-gray-900">B.A. (Honours) in English:</strong> Elite 4-year standard tracking complete classical lore and historical literature.</li>
+                        <li>🔷 <strong class="text-gray-900">M.A. Applied Linguistics:</strong> Advanced postgraduate study parsing computational syntax and second-language metrics.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-200">
+                    <h4 class="text-lg font-bold text-blue-900 mb-3">📦 Curated Course Packages</h4>
+                    <div class="grid grid-cols-2 gap-2 text-center text-2xs font-bold text-blue-900">
+                        <div class="bg-blue-50 p-2.5 rounded border border-blue-100">Prose Foundations</div>
+                        <div class="bg-indigo-50 p-2.5 rounded border border-indigo-100">Victorian Poetry</div>
+                        <div class="bg-purple-50 p-2.5 rounded border border-purple-100">Modern Criticism</div>
+                        <div class="bg-gray-50 p-2.5 rounded border border-gray-200">ELT Methodology</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2 text-sm">
+                    <h4 class="text-lg font-bold text-blue-900">📖 Freshman Research Citation Guides</h4>
+                    <p class="text-gray-600 text-xs leading-relaxed">Access official departmental manuals on formatting with the latest MLA stylesheet criteria before submitting your prose assignments.</p>
+                    <a href="product.html" class="text-blue-900 font-bold text-xs hover:underline inline-block">Review Guide Repositories &rarr;</a>
+                </div>
+                <div class="bg-gray-900 text-white p-6 rounded-xl shadow">
+                    <h4 class="text-base font-bold text-yellow-400 mb-2">🏛️ Institutional Mandate</h4>
+                    <p class="text-2xs text-gray-300 leading-relaxed">To stimulate advanced cognitive evaluation, expand linguistic mastery, and prepare scholars for globally competitive academic and professional landscapes.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="space-y-6">
+            
+            <div class="bg-white rounded-xl shadow border border-gray-200 overflow-hidden">
+                <div class="bg-blue-900 text-white px-4 py-3 font-bold text-sm flex items-center justify-between">
+                    <span>📌 Central Notice Board</span>
+                    <span class="bg-red-600 text-white font-mono text-3xs px-2 py-0.5 rounded animate-pulse">LIVE FEED</span>
+                </div>
+                <div class="p-4 divide-y divide-gray-100 text-xs">
+                    <div class="py-3 first:pt-0">
+                        <span class="text-3xs text-gray-400 block font-mono">June 08, 2026</span>
+                        <a href="product.html" class="text-blue-900 font-semibold hover:underline block mt-0.5">Form fill-up routine for B.A. Honours 3rd Year Final Examination released.</a>
+                    </div>
+                    <div class="py-3">
+                        <span class="text-3xs text-gray-400 block font-mono">June 02, 2026</span>
+                        <a href="contact.html" class="text-gray-700 hover:text-blue-900 block mt-0.5">Schedule for Freshman Orientation and Document Verification under Batch 2026.</a>
+                    </div>
+                    <div class="py-3">
+                        <span class="text-3xs text-gray-400 block font-mono">May 28, 2026</span>
+                        <a href="product.html" class="text-gray-700 hover:text-blue-900 block mt-0.5">Procurement of New Literary Journals in the Seminar Library Vault.</a>
+                    </div>
+                </div>
+                <div class="bg-gray-50 px-4 py-2 border-t border-gray-100 text-center">
+                    <a href="#" class="text-xs text-blue-900 font-bold hover:underline">View All Institutional Notices</a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow border border-gray-200 p-4">
+                <h4 class="font-bold text-sm text-gray-900 mb-3 border-b pb-1.5">⚡ Quick Navigation Desk</h4>
+                <div class="grid grid-cols-1 gap-2 text-xs font-semibold">
+                    <a href="https://www.du.ac.bd" target="_blank" class="p-2 bg-gray-50 rounded hover:bg-blue-50 hover:text-blue-900 border transition flex justify-between">
+                        <span>Dhaka University Portal</span><span>&rarr;</span>
+                    </a>
+                    <a href="http://www.nu.ac.bd" target="_blank" class="p-2 bg-gray-50 rounded hover:bg-blue-50 hover:text-blue-900 border transition flex justify-between">
+                        <span>National University Home</span><span>&rarr;</span>
+                    </a>
+                    <a href="https://moedu.gov.bd" target="_blank" class="p-2 bg-gray-50 rounded hover:bg-blue-50 hover:text-blue-900 border transition flex justify-between">
+                        <span>Ministry of Education</span><span>&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-xs border-t-4 border-blue-900 mt-12">
+        <p class="font-bold text-gray-300">🏛️ Gafargaon Government College, Mymensingh, Bangladesh</p>
+        <p class="mt-2 text-2xs opacity-60">&copy; 2026 All Rights Reserved. Maintained by Department of English IT Stack.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
